@@ -9,7 +9,7 @@ Dual degree in progress: Software Development at BYU-Idaho and Software Engineer
 **[rdstation-crm-mcp](https://github.com/fernandoludvig/rdstation-crm-mcp)**
 Open source MCP server for the RD Station CRM, published on npm and the official MCP registry. Any MCP-compatible agent can read and manage contacts, deals and tasks in a real CRM. TypeScript, Zod, Vitest, CI on GitHub Actions.
 
-**[Fauna Pública](https://fauna-publica.vercel.app)** 
+**[fauna-publica](https://fauna-publica.vercel.app)** 
 Two read-only text-to-SQL agents over Brazilian federal open data in Portuguese and English: **Tuca** queries 3.1M federal spending rows (Portal da Transparência/CGU, 2023–2026) and **Pinta** investigates 856 stalled federal public works (Obrasgov). Every model-generated query passes an AST allowlist gate (`sqlglot`) and runs on read-only DuckDB with a 3-attempt bound, atomic daily spend cap, per-visitor quota, Langfuse traces, and 39/40 execution-accuracy evals. LangGraph, Claude Haiku, DuckDB, FastAPI, Next.js.
 
 **[cite-or-escalate](https://github.com/fernandoludvig/cite-or-escalate)**
