@@ -29,13 +29,17 @@ Case studies of the work above, with the decisions and the numbers. Next.js 16, 
 
 ## 🛠️ Stack
 
-**LLMs & agents:** Anthropic (Claude API), OpenAI API, LangChain, MCP (Model Context Protocol), RAG, deterministic evals
+**LLMs & agents:** Anthropic (Claude API, structured outputs, prompt caching), OpenAI API, LangGraph, LangChain, MCP (Model Context Protocol), RAG, text-to-SQL agents with bounded retry loops, multi-agent routing
+
+**Evals & observability:** execution-accuracy and deterministic evals (golden sets, CI gates), LLM-as-judge, Langfuse (tracing, scores, datasets)
+
+**Data:** DuckDB, SQL, sqlglot (SQL validation), Parquet, Pydantic
 
 **Integrations & automation:** REST APIs and webhooks, RD Station CRM, Gmail API, Telegram, n8n, Make, Zapier, Albato
 
-**Development:** Python, TypeScript, JavaScript, FastAPI, Next.js, React, Google Apps Script
+**Development:** Python, TypeScript, JavaScript, FastAPI, Next.js, React, Tailwind, Google Apps Script
 
-**Tools:** Git, GitHub Actions, Docker, Vitest, pytest. I use Claude Code and Cursor daily for AI-assisted development.
+**Tools:** Git, GitHub Actions, Docker, Vercel, Render, Vitest, pytest. I use Claude Code and Cursor daily for AI-assisted development.
 
 ## 📫 Contact
 
