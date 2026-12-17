@@ -12,6 +12,9 @@ Open source MCP server for the RD Station CRM, published on npm and the official
 **[fauna-publica](https://fauna-publica.vercel.app)** 
 Two read-only text-to-SQL agents over Brazilian federal open data in Portuguese and English: **Tuca** queries 3.1M federal spending rows (Portal da Transparência/CGU, 2023–2026) and **Pinta** investigates 856 stalled federal public works (Obrasgov). Every model-generated query passes an AST allowlist gate (`sqlglot`) and runs on read-only DuckDB with a 3-attempt bound, atomic daily spend cap, per-visitor quota, Langfuse traces, and 39/40 execution-accuracy evals. LangGraph, Claude Haiku, DuckDB, FastAPI, Next.js.
 
+**[doc-pipeline](https://github.com/fernandoludvig/doc-pipeline)**
+Serverless invoice pipeline on AWS: a PDF lands in S3, Claude on Amazon Bedrock extracts the fields, deterministic rules validate them (line math, CNPJ check digits, duplicates), and the invoice is delivered to a webhook or sent to a human review queue. A grounding check requires every money value to be printed in the PDF's own text, which took false approvals from 4 to 0 on a 40-invoice eval (98% routing accuracy, US$0.0047/document). Step Functions, Lambda, DynamoDB, Terraform, live demo.
+
 **[cite-or-escalate](https://github.com/fernandoludvig/cite-or-escalate)**
 Support RAG agent whose answers pass three deterministic checks instead of an LLM judge: every claim and number must appear in the cited passage, the citation must be a document the retriever actually returned, and the answer may never promise an action. Any failure escalates to a human. 39 evaluated cases, a per-case report, and CI that fails the PR when grounding or escalation recall drops. Runs without an API key. Python.
 
@@ -39,7 +42,7 @@ Case studies of the work above, with the decisions and the numbers. Next.js 16, 
 
 **Development:** Python, TypeScript, JavaScript, FastAPI, Next.js, React, Tailwind, Google Apps Script
 
-**Tools:** Git, GitHub Actions, Docker, Vercel, Render, Vitest, pytest. I use Claude Code and Cursor daily for AI-assisted development.
+**Tools:** AWS (Bedrock, Lambda, Step Functions, DynamoDB, S3, Terraform), Git, GitHub Actions, Docker, Vercel, Render, Vitest, pytest. I use Claude Code and Cursor daily for AI-assisted development.
 
 ## 📫 Contact
 
